@@ -1,6 +1,4 @@
-#RelaxTools-Addin のカスタマイズ方法
-
-## Excel のリボンカスタマイズについては以下を参考。
+### Excel のリボンカスタマイズについては以下を参考。
 
 2007 Office Fluent リボンをカスタマイズする (開発者向け) (パート 1/3)
 https://msdn.microsoft.com/ja-jp/library/aa338202(v=office.12).aspx
@@ -14,7 +12,7 @@ https://msdn.microsoft.com/ja-jp/library/aa722523(v=office.12).aspx
 初心者忘備録
 http://www.ka-net.org/
 
-## 作業手順
+### 作業手順
 
 1. RelaxTools.xlsm にマクロを作成する。
 1. RelaxTools.xlsm の help シートにマクロの説明を記述する。
