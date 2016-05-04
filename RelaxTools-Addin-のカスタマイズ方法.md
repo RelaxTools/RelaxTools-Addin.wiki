@@ -17,16 +17,12 @@
 ### アイコンの設定
 
 * アイコンを変更する場合、customUI.xml.rels に画像ファイル名を登録する。
-
 * 「target」にファイル名を記述、「ID」にcustomUI.xmlのimegeで指定するIDを記述。
-
 * 面倒なので、名前は一緒にしちゃうのが吉かと。
 
 ### ファイルの配置
-customUI.xml を RelaxTools.xlsm の /customUI/ に配置する。(Excelのファイルは Zip なので RelaxTools.xlsm.zip などとリネームすると更新可能)
-
+* customUI.xml を RelaxTools.xlsm の /customUI/ に配置する。(Excelのファイルは Zip なので RelaxTools.xlsm.zip などとリネームすると更新可能)
 * customUI.xml.rels を RelaxTools.xlsm  の /customUI/_rels/ に配置する。
-
 * 画像ファイル を RelaxTools.xlsm  の /customUI/images/ に配置する。
 
 ### アドインファイルの作成
