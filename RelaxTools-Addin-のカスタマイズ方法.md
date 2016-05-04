@@ -14,15 +14,21 @@
 
 ラベル名をHelpシートから取得する場合にはgetLabelを使用して記述してください。
 
-4. アイコンを変更する場合、customUI.xml.rels に画像ファイル名を登録する。
+### アイコンの設定
+アイコンを変更する場合、customUI.xml.rels に画像ファイル名を登録する。
 
 「target」にファイル名を記述、「ID」にcustomUI.xmlのimegeで指定するIDを記述。
 面倒なので、名前は一緒にしちゃうのが吉かと。
 
-5. customUI.xml を RelaxTools.xlsm の /customUI/ に配置する。(Excelのファイルは Zip なので RelaxTools.xlsm.zip などとリネームすると更新可能)
-6. customUI.xml.rels を RelaxTools.xlsm  の /customUI/_rels/ に配置する。
-7. 画像ファイル を RelaxTools.xlsm  の /customUI/images/ に配置する。
-8. RelaxTools.xlsm を開き、Excelアドイン(*.xlam)で保存する。
+### ファイルの配置
+customUI.xml を RelaxTools.xlsm の /customUI/ に配置する。(Excelのファイルは Zip なので RelaxTools.xlsm.zip などとリネームすると更新可能)
+
+customUI.xml.rels を RelaxTools.xlsm  の /customUI/_rels/ に配置する。
+
+画像ファイル を RelaxTools.xlsm  の /customUI/images/ に配置する。
+
+### アドインファイルの作成
+RelaxTools.xlsm を開き、Excelアドイン(*.xlam)で保存する。
 
 ### Excel のリボンカスタマイズについては以下を参考。
 
