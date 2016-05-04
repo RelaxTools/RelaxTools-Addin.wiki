@@ -5,24 +5,24 @@
 
 内部の実行処理より呼び出されるため、最初に実行される部分は標準モジュールにSUBで作成する。
 
-1. RelaxTools.xlsm の help シートにマクロの説明を記述する。
+2. RelaxTools.xlsm の help シートにマクロの説明を記述する。
 
 「処理実行名」＝「作成したマクロ名」としてください。
 「区分」に「－」以外を設定した場合、「まとめ実行」や「ショートカット割当」に表示されます。
 
-1. customUI.xmlにマクロと同名のIDでUIをデザインする。
+3. customUI.xmlにマクロと同名のIDでUIをデザインする。
 
 ラベル名をHelpシートから取得する場合にはgetLabelを使用して記述してください。
 
-1. アイコンを変更する場合、customUI.xml.rels に画像ファイル名を登録する。
+4. アイコンを変更する場合、customUI.xml.rels に画像ファイル名を登録する。
 
 「target」にファイル名を記述、「ID」にcustomUI.xmlのimegeで指定するIDを記述。
 面倒なので、名前は一緒にしちゃうのが吉かと。
 
-1. customUI.xml を RelaxTools.xlsm の /customUI/ に配置する。(Excelのファイルは Zip なので RelaxTools.xlsm.zip などとリネームすると更新可能)
-1. customUI.xml.rels を RelaxTools.xlsm  の /customUI/_rels/ に配置する。
-1. 画像ファイル を RelaxTools.xlsm  の /customUI/images/ に配置する。
-1. RelaxTools.xlsm を開き、Excelアドイン(*.xlam)で保存する。
+5. customUI.xml を RelaxTools.xlsm の /customUI/ に配置する。(Excelのファイルは Zip なので RelaxTools.xlsm.zip などとリネームすると更新可能)
+6. customUI.xml.rels を RelaxTools.xlsm  の /customUI/_rels/ に配置する。
+7. 画像ファイル を RelaxTools.xlsm  の /customUI/images/ に配置する。
+8. RelaxTools.xlsm を開き、Excelアドイン(*.xlam)で保存する。
 
 ### Excel のリボンカスタマイズについては以下を参考。
 
