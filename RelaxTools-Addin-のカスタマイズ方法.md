@@ -38,9 +38,6 @@
 * [2007 Office Fluent リボンをカスタマイズする (開発者向け) (パート 1/3)]
 (https://msdn.microsoft.com/ja-jp/library/aa338202(v=office.12).aspx)
 
-* [2007 Office Fluent リボンをカスタマイズする (開発者向け) (パート 1/3)]
-(https://msdn.microsoft.com/ja-jp/library/aa338202(v=office.12).aspx)
-
 * [2007 Office Fluent リボンをカスタマイズする (開発者向け) (パート 2/3)]
 (https://msdn.microsoft.com/ja-jp/library/aa338199(v=office.12).aspx)
 
